@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jitsevanhauwaert.shelfshare",
+        "sha256_cert_fingerprints": ["BF:24:09:F1:5C:A3:72:5E:AB:33:03:82:FF:C4:32:61:68:E3:BD:E0:F7:E4:BC:A0:76:3F:C6:C8:42:2E:16:8B"]
+      }
+    }]
