@@ -1,8 +1,15 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.jitsevanhauwaert.shelfshare",
-        "sha256_cert_fingerprints": ["BF:24:09:F1:5C:A3:72:5E:AB:33:03:82:FF:C4:32:61:68:E3:BD:E0:F7:E4:BC:A0:76:3F:C6:C8:42:2E:16:8B"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jitsevanhauwaert.shelfshare",
+      "sha256_cert_fingerprints": [
+        "BF:24:09:F1:5C:A3:72:5E:AB:33:03:82:FF:C4:32:61:68:E3:BD:E0:F7:E4:BC:A0:76:3F:C6:C8:42:2E:16:8B",
+        "78:F0:F7:3F:2B:E2:EB:60:B6:41:EA:E0:BF:A6:04:3B:9B:6A:E9:1D:0D:1C:54:18:83:FB:44:F6:C5:3B:93:59"
+      ]
+    }
+  }
+]
